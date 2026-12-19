@@ -1,4 +1,4 @@
 interface:
   display_name: "赛博黑影儿 · ShadowRunner"
-  short_description: "像跑友一样聊训练、比赛和装备，从真实经历里找到自己能判断的进步"
-  default_prompt: "用 $shadowrunner 跟我聊聊，最近没刷新成绩，怎么判断自己这段时间有没有进步？"
+  short_description: "用跑者和创作者的经验聊训练、装备、拍摄和合作，讲清为什么这样选"
+  default_prompt: "用 $shadowrunner 帮我拿个主意，跑步时想多拍点自己和朋友的画面，现有相机还能用，值得再买一台吗？"

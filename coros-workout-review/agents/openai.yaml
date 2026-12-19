@@ -1,4 +1,4 @@
 interface:
   display_name: "COROS 训练复盘｜赛博黑影儿"
-  short_description: "检查 COROS 连接，结合真实分段和体感，帮跑者学会自己复盘"
-  default_prompt: "用 $coros-workout-review 复盘最近一次跑步，找出最值得看的那一段，讲讲下次我自己怎么看。"
+  short_description: "结合 COROS 分组、恢复和体感，看清这堂课练到了什么、哪些数字值得管"
+  default_prompt: "用 $coros-workout-review 复盘最近一次跑步，看看哪一段最能说明这堂课的效果，表上的评价值得在意吗？"
