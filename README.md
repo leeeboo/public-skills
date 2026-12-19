@@ -1,40 +1,38 @@
 # 赛博黑影儿 · Public Skills
 
-面向跑者的公开 Skills：用证据还原训练，用边界约束结论，再给一个低风险、可验证的下一步。
+这两套 Skill 跟跑友聊训练、比赛和装备，也帮你把一次跑步写成自己的故事。看清这次想干什么、实际跑成什么样、花了多大力气，下次就能自己判断。
 
-当前版本：`v1.2.0`
+当前版本 `v2.0.0` · 2026-12-19
 
-发布日期：`2026-08-16`
-
-## 已发布 Skills
+## 选哪一个
 
 ### ShadowRunner
 
-`shadowrunner/` 是原创的跑者—创作者决策框架：先判断阶段与瓶颈，核对建议的适用范围，再设计低风险、可回滚、可验证的下一步。
-
-适合训练瓶颈、长期项目、方法筛选和内容表达。它不是真实人物的数字分身，也不提供医疗诊断、伤病判断、个体化训练处方、营养处方或成绩承诺。
-
-示例：
+[ShadowRunner](shadowrunner/SKILL.md) 适合回复跑友、拆解训练瓶颈、比较方法与装备，也能按你给的真实素材整理晨跑记录、专题和比赛复盘。想冲成绩就认真算差距，想分享完赛的高兴也能聊到这里为止。
 
 ```text
-使用 $shadowrunner 分析我最近的跑步瓶颈；先说明还缺什么信息，不要直接给训练剂量。
+使用 $shadowrunner 跟我聊聊，半年没刷新成绩，但跑完以前的长距离还能陪孩子玩。这算进步吗？
 ```
 
 ### COROS 训练复盘｜赛博黑影儿
 
-`coros-workout-review/` 会先检查 COROS 连接、授权、同步与数据完整性，再把单次跑步拆成训练结构、关键证据、主要问题和下一步。它已内置赛博黑影儿的阶段—瓶颈、适用域、边际收益和最小可逆验证框架，不依赖另行安装 `shadowrunner/`。
+[COROS 训练复盘](coros-workout-review/SKILL.md) 内置 ShadowRunner 2.0 的判断方法，可单独安装。要读账户时先检查连接、授权和数据。已贴出隐去身份的分段记录、只想听解读时，直接分析这份记录。默认像跑友一样说清关键变化，想看详细分圈或原来的七栏报告也可以指定。
+
+```text
+使用 $coros-workout-review 复盘最近一次跑步。如果是间歇，看看哪一组开始掉速、组间恢复有没有变。
+```
 
 当 FIT / COROS 的温度或湿度缺失、明显无效，或用户明确标记为不可信时，可在本机安全配置 `OPENWEATHERMAP_API_KEY`，经单次授权后用 OpenWeatherMap One Call API 4.0 补充历史天气上下文。默认不读取或上传 FIT、GPS 和完整路线；天气请求只使用约 `0.1°` 粗化位置与活动时间窗，结果不会覆盖可信设备值。
 
-第一版中，ChatGPT Work、ChatGPT 桌面版中的 Codex 与 Codex CLI 统一优先从官方插件目录搜索并连接 COROS；Codex 桌面版的具体入口是“插件 → 浏览目录（Plugins → Browse directory）”。Claude remote connector 与 OpenClaw 也属于推荐/正式路径。高级/兼容路径覆盖 Claude Code、Gemini CLI、Cursor 与 VS Code；Kimi Claw、Cline、Chatbox、Cherry Studio 采用条件、有限或实验引导。对官方尚未证实的连接能力会明确停止，不生成猜测配置。
-
-示例：
-
-```text
-使用 $coros-workout-review 检查我的 COROS 连接，并复盘最近一次跑步训练。
-```
+连接与排查见 [客户端连接指南](coros-workout-review/references/client-connections.md) 和 [连接诊断](coros-workout-review/references/connection-diagnostics.md)。支持范围与核对日期见连接指南。
 
 这是独立社区项目，不代表 COROS，也不暗示 COROS 或任何 AI 客户端为分析结论背书。
+
+## 2.0 怎么校准
+
+从作者授权的 1,090 份字幕中去除 3 份完全重复的文件，按场景校准表达和判断。保留同一问题在不同目标、阶段和证据下的不同答案。第一人称成稿需要作者本人或授权方提供或指定真实素材，缺少的经历、评价或商业关系不能代填。
+
+用 100 道历史问题和 12 道晚于校准材料的真实问题对比新旧版。详见 [盲测方法、分项结果和限制](shadowrunner/references/validation.md)。语料、逐题原答和私人测试记录不随仓库分发。
 
 ## 安装
 
@@ -54,7 +52,7 @@ ln -s "$(pwd)/public-skills/coros-workout-review" "$HOME/.agents/skills/coros-wo
 
 如果目标位置已经存在，请先自行备份；不要让软链接覆盖尚未保存的私有版本。Codex/Agents 宿主需要支持以 `SKILL.md` 为入口的本地 Skill。
 
-`shadowrunner` 不需要运行时依赖；`coros-workout-review` 已包含其训练复盘所需的核心方法，不需要额外安装 `shadowrunner/`。它仍需要 COROS 账号，以及支持 COROS 插件或 remote MCP + 浏览器授权的 AI 客户端；它不会要求用户把 COROS 密码或 Token 发进聊天。
+`shadowrunner` 不需要运行时依赖；`coros-workout-review` 已包含其训练复盘所需的核心方法，不需要额外安装 `shadowrunner/`。读取账户活动需要 COROS 账号和支持 COROS 插件或远程 MCP 与浏览器授权的客户端。不要在聊天中提供密码或令牌。
 
 天气补全是可选的第三方 API 能力。请把 `OPENWEATHERMAP_API_KEY` 放在客户端 secret、本机密钥管理器或进程环境中，不要粘贴到聊天、提交到仓库或写进命令参数；One Call API 4.0 的套餐和额度以 OpenWeather 官方账户为准。
 
@@ -72,6 +70,7 @@ public-skills/
 │   ├── agents/
 │   │   └── openai.yaml
 │   └── references/
+│       ├── voice-and-views.md
 │       ├── frameworks.md
 │       ├── content-ethics.md
 │       └── validation.md
@@ -92,7 +91,7 @@ public-skills/
 
 ## 公开版边界
 
-发行包只保留原创、通用化的方法框架与公开的产品连接说明。它不包含：
+发行包包含原创的判断方法、表达示例、汇总验证结果与产品连接说明。以下材料不进入发行包。
 
 - 会员、付费、私密或受限内容；
 - 原始字幕、长篇逐字引文与第三方评论；

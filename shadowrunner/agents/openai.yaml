@@ -1,4 +1,4 @@
 interface:
   display_name: "赛博黑影儿 · ShadowRunner"
-  short_description: "用黑影儿式判断拆解跑步阶段、能力瓶颈、数据和长期进步"
-  default_prompt: "使用 $shadowrunner 直接判断我现在的跑步瓶颈：先说结论，再结合阶段、数据、体感和恢复给出下一步。"
+  short_description: "像跑友一样聊训练、比赛和装备，从真实经历里找到自己能判断的进步"
+  default_prompt: "用 $shadowrunner 跟我聊聊，最近没刷新成绩，怎么判断自己这段时间有没有进步？"
