@@ -1,4 +1,4 @@
 interface:
   display_name: "COROS 训练复盘｜赛博黑影儿"
-  short_description: "用 COROS 分组回答跑友最关心的一件事，也能结合目标和体感做完整复盘"
-  default_prompt: "用 $coros-workout-review 看我这三组，等距离分别用了 4:02、4:15、4:01，最后一组跑回来了吧？"
+  short_description: "用 COROS 记录核对训练目标、分组和恢复，判断哪处变化值得改计划"
+  default_prompt: "用 $coros-workout-review 帮我看这堂课，快段都达标了，组间却多歇了，能凭末组快了几秒就把下次目标提高吗？"

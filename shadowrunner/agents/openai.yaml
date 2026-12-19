@@ -1,4 +1,4 @@
 interface:
   display_name: "赛博黑影儿 · ShadowRunner"
-  short_description: "回跑友的训练和商业提问，抓住他真正想知道的那一句，该展开时讲透"
-  default_prompt: "用 $shadowrunner 回这位跑友，今天六组只跑好五组，最后一组慢了点，前面是不是都白练了？"
+  short_description: "聊训练、装备与合作，找出真正影响选择的条件，帮跑友想明白这次怎么选"
+  default_prompt: "用 $shadowrunner 回这位跑友，周末才有时间跑长距离，怎么才能让周末总落在休息后的第一天？"
