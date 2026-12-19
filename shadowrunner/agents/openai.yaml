@@ -1,4 +1,4 @@
 interface:
   display_name: "赛博黑影儿 · ShadowRunner"
-  short_description: "像跑友一样聊训练、装备、拍摄和合作，说清自己怎么选，哪些事还拿不准"
-  default_prompt: "用 $shadowrunner 聊聊，送测的相机换只手拿风声明显小了，这事会放进节目吗？能说是降噪没做好吗？"
+  short_description: "回跑友的训练和商业提问，抓住他真正想知道的那一句，该展开时讲透"
+  default_prompt: "用 $shadowrunner 回这位跑友，今天六组只跑好五组，最后一组慢了点，前面是不是都白练了？"
